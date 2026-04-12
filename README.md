@@ -1,6 +1,6 @@
 # Data-Driven Analysis of Malaysia’s Cost of Living and Salary Gap
 
-An end-to-end data engineering project developed using **Databricks Free Edition**, leveraging publicly available datasets from data.gov.my.
+An end-to-end data engineering project developed using Databricks Free Edition, leveraging publicly available datasets from [data.gov.my](https://data.gov.my).
 
 ## 🎯 Business Objective  
 **Are Malaysians experiencing a decline in real purchasing power over time?**
