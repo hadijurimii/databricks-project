@@ -7,10 +7,17 @@ An end-to-end data engineering project developed using **Databricks Free Edition
 
 ## 📊 Visualization Highlights  
 
-- Nominal vs Real Income Trends  
-- Income Growth vs Inflation Comparison  
-- State-Level Affordability Analysis  
-- Income Distribution Across B40, M40, and T20  
+- Nominal vs Real Income Trends
+![Nominal vs Real Income](assets/nominal-vs-real-income.png)
+
+- Income Growth vs Inflation Comparison
+![Income Growth vs Inflation](assets/income-growth-vs-inflation.png)
+
+- State-Level Affordability Analysis
+![Affordability by State](assets/affordability-by-state.png)
+  
+- Income Distribution Across B40, M40, and T20
+![B40/M40/T20 Distribution](assets/income-group-distribution.png)
 
 ## 🏗️ Data Architecture  
 This project follows the **Medallion Architecture** pattern:
@@ -48,7 +55,8 @@ All datasets are sourced from official Malaysian statistics (DOSM / data.gov.my)
 
 ## 📊 Dashboard  
 
-📄 View the full dashboard in PDF format: `assets/dashboard.pdf`
+📄 [View the full dashboard in PDF format:](assets/dashboard.pdf)
+
 
 ## 📒 Notebooks Overview  
 
