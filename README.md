@@ -1,1 +1,1 @@
-# living-cost-index-MY
+# Malaysia Cost Living & Salaries
